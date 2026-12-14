@@ -43,3 +43,9 @@ On Julia 1.12.7, ROCK2 moves a developed Coral field forward by more than 10,000
 - Swap the Gray–Scott reaction for FitzHugh–Nagumo, an excitable medium, and watch a drop set off travelling waves and spirals.
 
 Pick a [good first issue](https://github.com/JuliaPlay/GrayScott.jl/labels/good%20first%20issue) to get started.
+
+## Where to go next
+
+- [Catalyst.jl](https://github.com/SciML/Catalyst.jl) describes chemical reaction networks and turns them into differential equations.
+- [OrdinaryDiffEq.jl](https://github.com/SciML/OrdinaryDiffEq.jl) has the full set of solvers behind ROCK2, including implicit ones for stiff reactions.
+- [Ferrite.jl](https://github.com/Ferrite-FEM/Ferrite.jl) solves PDEs like this one on meshes beyond a regular grid.
